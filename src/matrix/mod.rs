@@ -1,6 +1,5 @@
 pub mod distributed;
-pub mod layout;
-pub mod local;
+pub mod node;
 
 // Optional re-exports (nice API)
 // pub use distributed::DistributedMatrix;
